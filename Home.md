@@ -1,18 +1,17 @@
 # Welcome to the MultiCultural Game-Game wiki!
 
-Here is our magnificent game:
+Here is our goal:
 
-1. Space shooter initial setup, ex: ship, obstacles, etc 
-1. Space Shooter power-ups, score, and difficulty 
-1. Atari Breakout initial setup, the game design, paddle movement, ball physics, collision detection 
-1. Faster ball movement when paddle is moving faster 
-1. Trivia initial home page 
-1. History Trivia 
-1. Geography Trivia 
-1. Sports Trivia 
-1. Movies trivia 
-1. Home page with each game and when you click the link it redirects you to the game. 
-1. Better looking, more attractive home page with loading screen. 
-1. Credits page. 
-1. Home page like section and comment section. 
-1. Navigation bar for home and credit page.
+We will have a home page consisting of a loading screen, our logo, a "meet the team" page and direct access to our 3 mini games. The 3 games featured are Atari Breakout, Space Shooter, and Trivia.
+
+Atari:
+This is the classic style game in which the paddle must move the paddle and bounce the ball trying to destroy the coloured bricks.
+
+Space Shooter:
+
+This is the classic style game in which the player is operating the spaceship. Their goal is to dodge the incoming enemies while picking up power-ups to help.
+
+Trivia:
+This is a nice family fun Trivia game in which players will have to answer questions. The question types will vary by category. 
+
+Provided by GJ, RD, DW, SR. 

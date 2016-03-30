@@ -1,5 +1,5 @@
 # Welcome to the MultiCultural Game-Game wiki!
-
+![](http://i.imgur.com/DdTNpNe.png)
 Here are our tasks:
 
 1. Space shooter ship, 

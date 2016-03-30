@@ -1,0 +1,1 @@
+At the completion of this class, Ruemu as added power-ups, the github as been cleaned up, and the comment section is coming along. Also, Surin is adding collision detection and Geoffrey is adding score to the trivia games. Therefore, we have 2 items left on the sprint backlog.

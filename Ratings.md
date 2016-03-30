@@ -25,5 +25,5 @@
 
 
 * George-Gauvierre6 -
-"I wish I was in your group1. Charlie"
+"I wish I was in your group! Charlie"
 ![](http://i.imgur.com/eY3Hudj.png)

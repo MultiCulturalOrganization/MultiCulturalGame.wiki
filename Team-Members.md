@@ -1,4 +1,4 @@
-# # Meet the Team!
+# Meet the Team!
 
 Geoffrey: Scrum Master, Coder
 Ruemu: Coder

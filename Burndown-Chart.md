@@ -7,6 +7,7 @@ Here are our tasks:
 1. Space Shooter power-ups 
 1. Space Shooter score
 1. Space Shooter difficulty 
+1. Space Shooter images
 
 1. Atari Breakout create bricks
 1. Atari Breakout paddle movement
@@ -14,7 +15,6 @@ Here are our tasks:
 1. Atari Breakout collision detection for ball on paddle
 1. Atari Breakout collision detection for ball on box
 1. Atari Breakout collision detection for ball on bricks
-1. Atari Breakout faster ball movement when paddle is moving faster 
 
 1. Trivia initial home page 
 1. History Trivia 

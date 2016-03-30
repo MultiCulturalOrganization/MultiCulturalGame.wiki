@@ -1,3 +1,3 @@
 # Burndown Chart 
 
-![](http://i.imgur.com/4PpnfeI.png)
+![](http://i.imgur.com/U6P7NIA.png)

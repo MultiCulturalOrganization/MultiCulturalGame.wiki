@@ -1,4 +1,4 @@
-Welcome to the multicultural Game- wiki!
+# Welcome to the MultiCultural Game-Game wiki!
 
 Here is our magnificent game:
 

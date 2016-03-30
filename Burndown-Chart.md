@@ -26,5 +26,5 @@ Here are our tasks:
 1. Better looking, more attractive home page with loading screen
 1. Credits page
 1. Home page like section and comment section
-1. Navigation bar for home and credit page
-23. Connect the Games
+1. Navigation bar for home 
+23. Profiles

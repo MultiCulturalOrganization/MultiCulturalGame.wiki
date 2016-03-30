@@ -5,11 +5,11 @@
 
 Here is our magnificent game:
 
-Space Shooter:
+1. Space Shooter:
 1. Space shooter ship, 
 1. Space shooter obstacles
-1. Space Shooter power-ups, 
-1. Space Shooter score, 
+1. Space Shooter 1. * 1. power-ups, 
+1. Space S1. * 1. hooter score, 
 1. Space Shooter difficulty 
 
 Atari:

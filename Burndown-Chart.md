@@ -2,17 +2,17 @@
 Here are our tasks:
 
 1. Space shooter ship, 
+1. Space Shooter images
 1. Space shooter obstacles
 1. Space Shooter power-ups 
 1. Space Shooter score
 1. Space Shooter difficulty 
-1. Space Shooter images
 
 1. Atari Breakout create bricks
 1. Atari Breakout paddle movement
 1. Atari Breakout ball physics
 1. Atari Breakout collision detection for ball on paddle
-1. Atari Breakout collision detection for ball on box
+1. Atari Breakout collision detection for ball on borders
 1. Atari Breakout collision detection for ball on bricks
 
 1. Trivia initial home page 
@@ -25,4 +25,4 @@ Here are our tasks:
 1. Better looking, more attractive home page with loading screen
 1. Credits page
 1. Home page like section and comment section
-1. Navigation bar for home 
+1. Navigation bar for home and credit pages

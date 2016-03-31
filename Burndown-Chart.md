@@ -20,6 +20,7 @@ Here are our tasks:
 1. Geography Trivia 
 1. Sports Trivia 
 1. Movies trivia 
+1. Scores and question number for all of the trivia games
 
 1. Home page with each game and when you click the link it redirects you to the game 
 1. Better looking, more attractive home page with loading screen

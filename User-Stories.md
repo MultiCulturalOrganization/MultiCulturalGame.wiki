@@ -9,8 +9,8 @@ User Stories:
 * RedStar -                                                                                                                                   
 "I LOVE THIS. I PLAY ALL THE GAMES 24/7. If you guys could add cooler graphics because that would enhance gameplay."
 
-* Cruiser1447 - 
+* Cruiser1447 -               
 "I really like the trivia game because I am a trivia lover. If you guys could add multiple categories that would be good. This would increase the number of people who would play with me because they have another subject area that they are more comfortable in"
 
-* BoatyMcBoatFace - 
+* BoatyMcBoatFace -             
 "I love throw back games such as your Space Shooter and Atari Breakout. Could you guys add some more sounds because this would help add to the gaming experience."

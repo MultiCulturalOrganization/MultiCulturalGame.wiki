@@ -12,7 +12,7 @@
 
 ![](http://i.imgur.com/AJe9xJA.png)
 
-* Surin: Surin "Dream" Rao has been this team's lead programmer for the Atari Breakout game. He is always prepared and has his code up to GitHub. He is also the GitHub manger, managing some of the wikis, and keeping the repository clean and updated. He has been an integral part of the MultiCultural Organization joining on March 4th, and being one of the 4 founding members.
+* Surin: Surin "Dream" Rao has been this team's lead programmer for the Atari Breakout game. He is always prepared and has his code up to GitHub. He is also the GitHub manager, managing some of the wikis, and keeping the repository clean and updated. He has been an integral part of the MultiCultural Organization joining on March 4th, and being one of the 4 founding members.
 
 ![](http://i.imgur.com/mwMqj6W.png)
 

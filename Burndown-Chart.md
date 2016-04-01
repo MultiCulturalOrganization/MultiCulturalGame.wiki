@@ -1,6 +1,8 @@
+
+***
 # Welcome to the MultiCultural Game-Game wiki!
 Here are our tasks:
-
+![](http://imgur.com/OOm00NH)
 1. Space shooter ship, 
 1. Space Shooter images
 1. Space shooter obstacles

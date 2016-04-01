@@ -6,7 +6,6 @@ Here are our tasks:
 1. Space shooter obstacles
 1. Space Shooter power-ups 
 1. Space Shooter score
-1. Space Shooter difficulty 
 
 1. Atari Breakout create bricks
 1. Atari Breakout paddle movement

@@ -22,3 +22,6 @@ At the completion of this class, Ruemu as added power-ups, the github as been cl
 
 ###Start of scrum:
 To start off, as with every scrum, we started with our standup meeting, where we discussed our final scrum. Over the 2 days of break, Surin has managed to finish the collision detection for the atari breakout game, and Daniel has finished making the like and comment section, also, Geoffrey has created a way to keep score and keep track of the question number. Furthermore, we discussed what our goals were to finish up our game. Ruemu will add images and sounds to the space shooter, Daniel will create links to each game, and the github will be improved. As of the start of the 3rd scrum, there are 2 tasks left on the burndown chart. 
+
+###End of scrum:
+After a very productive session, we managed to finish off all of the items on our sprint backlog and we had successfully gotten the burndown chart down to the zero mark. It only took us about half of the class, so for the remainder, we were busy perfecting our games and bug fixing. So as of the end of our final scrum, scrum 3, we have finished our project, designing a website that goes to 3 separate games, a space shooter game, a trivia game, and an atari breakout game.

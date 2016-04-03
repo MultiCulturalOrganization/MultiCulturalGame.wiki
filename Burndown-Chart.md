@@ -29,5 +29,5 @@ Here are our tasks:
 1. Home page with each game and when you click the link it redirects you to the game 
 1. Better looking, more attractive home page with loading screen
 1. Credits page
-1. Home page like section and comment section
+1. Home page comment section
 1. Navigation bar for home and credit pages

@@ -1,11 +1,10 @@
 
 ***
-# Burndown Chart
-![](https://github.com/MultiCulturalOrganization/MultiCulturalGame/blob/master/Burndown%20Chart/Screen%20Shot%202016-04-01%20at%203.01.26%20PM.png)
+![](http://i.imgur.com/rTg0ubf.png)
+
 
 Here are our tasks:   
-![](https://github.com/MultiCulturalOrganization/MultiCulturalGame/blob/master/Burndown%20Chart/Screen%20Shot%202016-04-02%20at%203.24.18%20PM.png)
-                                                                                                                                   
+                                                                                                                                 
 1. Space shooter ship
 1. Space Shooter images
 1. Space shooter obstacles

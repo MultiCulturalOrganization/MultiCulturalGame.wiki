@@ -2,7 +2,7 @@
 ***
 ![](http://i.imgur.com/UAvq96R.png)
 
-
+These were inspired from our user stories:
 Here are our tasks (Product/Sprint backlog):   
                                                                                                                                  
 1. Space shooter ship

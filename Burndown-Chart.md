@@ -3,7 +3,7 @@
 ![](http://i.imgur.com/UAvq96R.png)
 
 
-Here are our tasks (Sprint backlog):   
+Here are our tasks (Product backlog):   
                                                                                                                                  
 1. Space shooter ship
 1. Space Shooter images

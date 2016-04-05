@@ -1,7 +1,7 @@
 # Daily Digest:
 
 ## First meeting: (March 4)
-The MultiCultural Organization has been born. The 4 founding members met today to discuss what the plans might be. We decided on a homepage which will link to 3 different mini-games.
+The MultiCultural Organization has been born. The 4 founding members met today to discuss what the plans might be. We decided on a homepage which will link to 3 different mini-games. And at that time we decided on a space shooter game, a trivia game, and we debated on whether to make a atari breakout style game or an endless runner type game. 
 
 ## Scrum #1: (March 10)
 
